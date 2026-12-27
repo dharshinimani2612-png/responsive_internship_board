@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internship Board</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>Internship Board</h1>
+      <p>Accessible opportunities across mobile, tablet, and desktop.</p>
+      <div class="controls" role="search">
+        <label for="searchInput" class="sr-only">Search internships</label>
+        <input id="searchInput" type="search" placeholder="Search role or company..." />
+        <label for="locationFilter" class="sr-only">Filter by location</label>
+        <select id="locationFilter">
+          <option value="">All locations</option>
+          <option value="Remote">Remote</option>
+          <option value="Chennai">Chennai</option>
+          <option value="Bengaluru">Bengaluru</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="board" class="grid" aria-live="polite"></section>
+    <nav class="pagination" aria-label="Pagination">
+      <button id="prevBtn" type="button">Previous</button>
+      <span id="pageInfo">Page 1</span>
+      <button id="nextBtn" type="button">Next</button>
+    </nav>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
